@@ -1,5 +1,11 @@
 # DBZ Digital TCG — Alpha
 
+## Android
+
+[Download the current Android player release](https://github.com/JoePerry/DBZ-Digital-TCG-Downloads/releases/latest). Under **Assets**, choose the single file ending in **.apk**. Its name starts with **Dragon-Ball-Z-Online-v**. Existing players can also open **Check for Updates** in the app and install over their current version.
+
+## Windows
+
 [Download the Windows installer](https://github.com/JoePerry/DBZ-Digital-TCG-Downloads/releases/latest/download/DBZ-Digital-TCG-Setup.exe)
 
 1. Run **DBZ-Digital-TCG-Setup.exe** (about 18 MB).
@@ -14,7 +20,7 @@ The launcher checks for updates each time you open it. It reuses unchanged downl
 packages, verifies downloaded files, and keeps player saves separate from game
 versions. Updates wait until the previous game session has closed.
 
-Only download **Setup** to get started. The ZIP components and `latest.json` in
+On Windows, download **Setup** to get started. The ZIP components and `latest.json` in
 Releases are used automatically by the launcher.
 
 This repository contains release downloads and these instructions only.
