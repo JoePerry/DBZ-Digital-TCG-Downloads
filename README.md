@@ -2,7 +2,7 @@
 
 ## Android
 
-[Download the current Android player release](https://github.com/JoePerry/DBZ-Digital-TCG-Downloads/releases/latest). Under **Assets**, choose the single file ending in **.apk**. Its name starts with **Dragon-Ball-Z-Online-v**. Existing players can also open **Check for Updates** in the app and install over their current version.
+[Download the current Android player release](https://github.com/JoePerry/DBZ-Digital-TCG-Downloads/releases/tag/alpha-2026.12.21.2). Under **Assets**, choose the single file ending in **.apk**. Its name starts with **Dragon-Ball-Z-Online-v**. Existing players can also open **Check for Updates** in the app and install over their current version.
 
 ## Windows
 
